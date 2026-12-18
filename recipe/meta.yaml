@@ -1,8 +1,6 @@
 {% set name = "healsparse" %}
 {% set version = "1.16.1" %}
 {% set sha256 = "53c7c3304a6fbfc2eb0347494da4ed039fc03f0764d4b2c9714fafb910794990" %}
-{% set python_min = "3.11" %}
-
 
 package:
   name: {{ name|lower }}
